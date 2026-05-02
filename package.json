@@ -1,0 +1,20 @@
+{
+  "name": "megamania-remake",
+  "version": "1.0.0",
+  "description": "Um remake moderno do clássico Megamania do Atari 2600 usando HTML5 Canvas.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "atari",
+    "megamania",
+    "remake",
+    "javascript",
+    "canvas",
+    "game"
+  ],
+  "author": "Thiagohealthdev",
+  "license": "MIT"
+}
